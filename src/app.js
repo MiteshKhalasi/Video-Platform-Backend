@@ -30,5 +30,10 @@ app.use("/api/v1/comments", commentRouter)
 app.use("/api/v1/tweets", tweetRouter)
 
 
+import projectRoutes from "./routes/project.routes.js";
+
+app.use("/api/projects", projectRoutes);
+
+
 export { app }
 
